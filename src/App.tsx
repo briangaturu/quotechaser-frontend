@@ -3,7 +3,11 @@ import { AppLayout } from "./layouts/AppLayout";
 import { ProtectedRoute } from "./components/ProtectedRoute";
 import { AuthPage } from "./pages/AuthPage";
 import { DashboardPage } from "./pages/DashboardPage";
-import { PlaceholderPage } from "./pages/PlaceholderPage";
+import { CustomersPage } from "./pages/CustomersPage";
+import { QuotationsPage } from "./pages/QuotationsPage";
+import { FollowUpsPage } from "./pages/FollowUpsPage";
+import { EmailTemplatesPage } from "./pages/EmailTemplatesPage";
+import { SettingsPage } from "./pages/SettingsPage";
 
 export function App() {
   return (
@@ -13,11 +17,11 @@ export function App() {
       <Route element={<ProtectedRoute />}>
         <Route element={<AppLayout />}>
           <Route index element={<DashboardPage />} />
-          <Route path="/quotations" element={<PlaceholderPage title="Quotations" />} />
-          <Route path="/customers" element={<PlaceholderPage title="Customers" />} />
-          <Route path="/follow-ups" element={<PlaceholderPage title="Follow-ups" />} />
-          <Route path="/email-templates" element={<PlaceholderPage title="Email Templates" />} />
-          <Route path="/settings" element={<PlaceholderPage title="Settings" />} />
+          <Route path="/quotations" element={<QuotationsPage />} />
+          <Route path="/customers" element={<CustomersPage />} />
+          <Route path="/follow-ups" element={<FollowUpsPage />} />
+          <Route path="/email-templates" element={<EmailTemplatesPage />} />
+          <Route path="/settings" element={<SettingsPage />} />
         </Route>
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
